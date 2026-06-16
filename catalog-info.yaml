@@ -1,0 +1,16 @@
+---
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: my_ansible_collection.my_ansible_collection
+  tags:
+    - ansible
+    - collection
+  annotations:
+    backstage.io/techdocs-ref: dir:.
+    github.com/project-slug: maarten-vandeperre/my-ansible-collecction
+spec:
+  type: collection-project
+  system: automation
+  lifecycle: production
+  owner: group:default/maartens-organization
